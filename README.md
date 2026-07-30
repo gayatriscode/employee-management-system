@@ -45,10 +45,10 @@ The application follows the classic **MVC (Model-View-Controller)** design patte
 ## Configuration
 Ensure your HikariCP connection parameters in your database configuration file (or context initialization) match your local MySQL credentials:
 
-jdbcUrl=jdbc:mysql://localhost:3306/empproject?useSSL=false&allowPublicKeyRetrieval=true
-username=YOUR_MYSQL_USERNAME
-password=YOUR_MYSQL_PASSWORD
-driverClassName=com.mysql.cj.jdbc.Driver
+* jdbcUrl=jdbc:mysql://localhost:3306/empproject?useSSL=false&allowPublicKeyRetrieval=true
+* username=YOUR_MYSQL_USERNAME
+* password=YOUR_MYSQL_PASSWORD
+* driverClassName=com.mysql.cj.jdbc.Driver
 
 ## Features
 * **Add Employee:**
